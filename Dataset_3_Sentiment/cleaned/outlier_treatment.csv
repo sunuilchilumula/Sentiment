@@ -1,0 +1,3 @@
+column,lower_bound,upper_bound,values_capped
+Retweets,7.5,35.5,25
+Likes,12.5,72.5,18

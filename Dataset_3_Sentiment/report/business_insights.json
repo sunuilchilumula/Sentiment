@@ -1,0 +1,14 @@
+[
+  "The cleaned dataset contains 710 rows and 13 columns.",
+  "No missing values remain after cleaning (0 total).",
+  "The target or focal field is 'Sentiment'.",
+  "Retweets has a median of 22.00 and an interquartile range of 7.00.",
+  "Likes has a median of 43.00 and an interquartile range of 15.00.",
+  "Year has a median of 2,021.00 and an interquartile range of 4.00.",
+  "Month has a median of 6.00 and an interquartile range of 6.00.",
+  "'A compassionate rain, tears of empathy falling gently, nurturing the seeds of kindness in the garden of human connections.' is the leading Text category, representing 0.3% of rows.",
+  "'Positive' is the leading Sentiment category, representing 6.3% of rows.",
+  "'Bookworm' is the leading User category, representing 0.4% of rows.",
+  "The strongest numeric linear relationship is Retweets vs Likes (r=0.998).",
+  "The text corpus contains 191 fine-grained emotion labels."
+]

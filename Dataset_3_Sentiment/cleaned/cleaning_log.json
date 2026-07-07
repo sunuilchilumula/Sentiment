@@ -1,0 +1,28 @@
+{
+  "initial_rows": 732,
+  "initial_columns": 15,
+  "dropped_unnecessary_columns": [
+    "Unnamed: 0.1",
+    "Unnamed: 0"
+  ],
+  "standardized_text_columns": [
+    "Text",
+    "Sentiment",
+    "Timestamp",
+    "User",
+    "Platform",
+    "Hashtags",
+    "Country"
+  ],
+  "converted_date_columns": [
+    "Timestamp"
+  ],
+  "duplicates_removed": 22,
+  "missing_before_imputation": {},
+  "missing_after_imputation": 0,
+  "outlier_method": "IQR winsorization on eligible feature columns",
+  "outlier_values_capped": 43,
+  "categorical_encoding": "Semantic labels retained in cleaned data; OneHotEncoder used inside ML pipelines.",
+  "final_rows": 710,
+  "final_columns": 13
+}
